@@ -1,0 +1,45 @@
+body {
+    background-color: #1a1a1a;
+    color: white;
+    padding-bottom: 80px;
+}
+
+.navbar {
+    background-color: #20232a;
+    border-bottom: 3px solid #61dafb;
+}
+
+.card {
+    background-color: #2a2a2a;
+    border: 2px solid #61dafb;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+img {
+    height: 400px !important;
+    object-fit: cover;
+}
+
+.btn-db {
+    background-color: #61dafb;
+    color: black;
+    font-weight: bold;
+}
+
+footer {
+    background-color: #20232a;
+}
+
+.filter-btn {
+    flex: 1;
+    margin: 0 4px;
+    font-size: 0.8rem;
+    background-color: #61dafb;
+    color: black;
+    font-weight: bold;
+}
